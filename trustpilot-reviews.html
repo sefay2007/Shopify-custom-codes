@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Trustpilot Reviews</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f5fdf5;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      margin-top: 30px;
+      font-size: 26px;
+      font-weight: bold;
+      color: #333;
+      text-align: center;
+    }
+
+    h1 span {
+      background: linear-gradient(to bottom, #28a745 0%, #d3f9d8 100%);
+      -webkit-background-clip: text;
+      color: transparent;
+    }
+
+    p.subtitle {
+      margin-top: 5px;
+      font-size: 16px;
+      color: #555;
+      text-align: center;
+    }
+
+    .trust-score {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      color: #333;
+      margin-top: 10px;
+    }
+
+    .trust-score img {
+      width: 100px;
+      margin-right: 10px;
+    }
+
+    .trust-score strong {
+      font-weight: bold;
+    }
+
+    .reviews {
+      display: flex;
+      gap: 20px;
+      overflow-x: auto;
+      padding: 20px;
+      margin: 20px auto;
+      width: 90%;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    .reviews::-webkit-scrollbar {
+      height: 8px;
+    }
+
+    .reviews::-webkit-scrollbar-thumb {
+      background-color: #28a745;
+      border-radius: 10px;
+    }
+
+    .reviews::-webkit-scrollbar-track {
+      background-color: #e6f7ea;
+    }
+
+    .review {
+      background-color: #fff;
+      border-radius: 8px;
+      padding: 20px;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      border-left: 4px solid #28a745;
+      width: 300px;
+      flex-shrink: 0;
+    }
+
+    .review .name {
+      font-weight: bold;
+      font-size: 14px;
+      color: #333;
+    }
+
+    .review .time {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 10px;
+    }
+
+    .review .text {
+      font-size: 14px;
+      color: #555;
+      margin-bottom: 10px;
+      line-height: 1.5;
+    }
+
+    .review .verified {
+      font-size: 12px;
+      color: #28a745;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .review .stars {
+      color: #28a745;
+      font-size: 14px;
+    }
+
+    .total-score {
+      background: linear-gradient(to top, #d3f9d8 0%, #f5fdf5 100%);
+      padding: 15px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+
+    .total-score span {
+      background-color: #28a745;
+      color: #fff;
+      padding: 2px 8px;
+      border-radius: 4px;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Jouw <span>tevredenheid</span> is ons succes</h1>
+  <p class="subtitle">Wij hechten waarde aan jouw feedback</p>
+
+  <div class="trust-score">
+    <img src="https://i.imgur.com/EHjNmTM.png" alt="5 sterren">
+    <div>Trustscore <strong>4.8</strong> | 2682+ reviews</div>
+  </div>
+
+  <div class="reviews">
+    <div class="review">
+      <div class="name">Tom J.</div>
+      <div class="time">7 uur geleden</div>
+      <div class="text">"Eindelijk geen gedoe meer met mijn telefoon en sleutels in m’n zak tijdens het trainen!"</div>
+      <div class="verified">✔ Geverifieerde Review</div>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <div class="review">
+      <div class="name">Daniel V.</div>
+      <div class="time">2 dagen geleden</div>
+      <div class="text">"Blijft echt super stevig hangen, zelfs als ik mijn zware sportfles erin doe."</div>
+      <div class="verified">✔ Geverifieerde Review</div>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <div class="review">
+      <div class="name">Anissa T.</div>
+      <div class="time">1 week geleden</div>
+      <div class="text">"Heel handig tijdens mijn trainingen. Alles blijft op z’n plek en ik hoef niet steeds te zoeken naar mijn spullen."</div>
+      <div class="verified">✔ Geverifieerde Review</div>
+      <div class="stars">★★★★★</div>
+    </div>
+
+    <div class="review">
+      <div class="name">Sjuul G.</div>
+      <div class="time">2 weken geleden</div>
+      <div class="text">"Slim bedacht! Ik gebruik hem nu elke dag in de sportschool."</div>
+      <div class="verified">✔ Geverifieerde Review</div>
+      <div class="stars">★★★★★</div>
+    </div>
+  </div>
+
+  <div class="total-score">
+    Gebaseerd op <span>2682</span> geverifieerde reviews
+  </div>
+
+</body>
+</html>
